@@ -131,6 +131,9 @@
           "id": "io.github.douglas.netdeck"
         },
         {
+          "id": "omarchy.mv7plus"
+        },
+        {
           "id": "omarchy.audio"
         },
         {
@@ -144,6 +147,9 @@
     },
     "neoshIconFontSize": 11,
     "position": "top"
+  },
+  "dock": {
+    "visibility": "hidden"
   },
   "idle": {
     "lock": 300,
