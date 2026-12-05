@@ -2,6 +2,6 @@
   "name": "mise-npm-install",
   "private": true,
   "dependencies": {
-    "@herb-tools/language-server": "0.11.2"
+    "@herb-tools/language-server": "0.11.3"
   }
 }

@@ -3,123 +3,123 @@
 lockfile_version = 3
 
 [[tools."aqua:CircleCI-Public/circleci-cli"]]
-version = "1.20.0"
+version = "1.22.0"
 backend = "aqua:CircleCI-Public/circleci-cli"
 specifiers = ["latest"]
 
 [tools."aqua:CircleCI-Public/circleci-cli"."platforms.linux-arm64"]
-checksum = "sha256:f9b6f9f7c02b595665fbdfdc281a8680cedb49babbd037237e4ec8c2672196f5"
+checksum = "sha256:8fde9157a3cf89d38ecab3aa997617e8ff65ff03f7a11d1c85cf40f50e251d08"
 checksum_source = "mise-versions"
-url = "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.20.0/circleci-cli_1.20.0_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/CircleCI-Public/circleci-cli/releases/assets/797791310"
+url = "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.22.0/circleci-cli_1.22.0_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/CircleCI-Public/circleci-cli/releases/assets/828729671"
 
 [tools."aqua:CircleCI-Public/circleci-cli"."platforms.linux-arm64-musl"]
-checksum = "sha256:f9b6f9f7c02b595665fbdfdc281a8680cedb49babbd037237e4ec8c2672196f5"
+checksum = "sha256:8fde9157a3cf89d38ecab3aa997617e8ff65ff03f7a11d1c85cf40f50e251d08"
 checksum_source = "mise-versions"
-url = "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.20.0/circleci-cli_1.20.0_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/CircleCI-Public/circleci-cli/releases/assets/797791310"
+url = "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.22.0/circleci-cli_1.22.0_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/CircleCI-Public/circleci-cli/releases/assets/828729671"
 
 [tools."aqua:CircleCI-Public/circleci-cli"."platforms.linux-x64"]
-checksum = "sha256:1080fb8bc7766fe0b03398cfc00446a4c19ff2cfaef604bd5c84a819bf8947e6"
-url = "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.20.0/circleci-cli_1.20.0_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/CircleCI-Public/circleci-cli/releases/assets/797791318"
+checksum = "sha256:01f230b2ff65ee638a3233a90b969cadd4dc7b1ec3ce400cb4bd81e9717154a4"
+url = "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.22.0/circleci-cli_1.22.0_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/CircleCI-Public/circleci-cli/releases/assets/828729664"
 
 [tools."aqua:CircleCI-Public/circleci-cli"."platforms.linux-x64-musl"]
-checksum = "sha256:1080fb8bc7766fe0b03398cfc00446a4c19ff2cfaef604bd5c84a819bf8947e6"
+checksum = "sha256:01f230b2ff65ee638a3233a90b969cadd4dc7b1ec3ce400cb4bd81e9717154a4"
 checksum_source = "mise-versions"
-url = "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.20.0/circleci-cli_1.20.0_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/CircleCI-Public/circleci-cli/releases/assets/797791318"
+url = "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.22.0/circleci-cli_1.22.0_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/CircleCI-Public/circleci-cli/releases/assets/828729664"
 
 [tools."aqua:CircleCI-Public/circleci-cli"."platforms.macos-arm64"]
-checksum = "sha256:e7e6507884ef8b47ad7563e6cae9e1ec30cf0959e0b1201ccc20ef418f33b45b"
+checksum = "sha256:90dfc7bc5b89862f0360a7f2a34e9e63e1fbebaad89aeec6e331dc7dac56c6fc"
 checksum_source = "mise-versions"
-url = "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.20.0/circleci-cli_1.20.0_darwin_arm64.tar.gz"
-url_api = "https://api.github.com/repos/CircleCI-Public/circleci-cli/releases/assets/797791259"
+url = "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.22.0/circleci-cli_1.22.0_darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/CircleCI-Public/circleci-cli/releases/assets/828729773"
 
 [tools."aqua:CircleCI-Public/circleci-cli"."platforms.macos-x64"]
-checksum = "sha256:805050f76a2f719c9c2a76fbb773a5c8a1b190d70ca1ee2bd12327902418e685"
+checksum = "sha256:5d16d6a0114f5ef4ec55d34dbc00b2d53bbc3b8c3e6e48c967a1801c15fdc0d9"
 checksum_source = "mise-versions"
-url = "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.20.0/circleci-cli_1.20.0_darwin_amd64.tar.gz"
-url_api = "https://api.github.com/repos/CircleCI-Public/circleci-cli/releases/assets/797791272"
+url = "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.22.0/circleci-cli_1.22.0_darwin_amd64.tar.gz"
+url_api = "https://api.github.com/repos/CircleCI-Public/circleci-cli/releases/assets/828729665"
 
 [tools."aqua:CircleCI-Public/circleci-cli"."platforms.windows-x64"]
-checksum = "sha256:11ab394e0e1dc204956cc0fa6270734c9e1f2211994e97892eaf1518acde3fc1"
+checksum = "sha256:e44c86797c4439aacb8fa329d81956e614a1b23b2a7e8cb709b4954daa9cc0d4"
 checksum_source = "mise-versions"
-url = "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.20.0/circleci-cli_1.20.0_windows_amd64.zip"
-url_api = "https://api.github.com/repos/CircleCI-Public/circleci-cli/releases/assets/797791273"
+url = "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.22.0/circleci-cli_1.22.0_windows_amd64.zip"
+url_api = "https://api.github.com/repos/CircleCI-Public/circleci-cli/releases/assets/828729771"
 
 [[tools."aqua:EmbarkStudios/cargo-deny"]]
-version = "0.22.2"
+version = "0.22.3"
 backend = "aqua:EmbarkStudios/cargo-deny"
 specifiers = ["latest"]
 
 [tools."aqua:EmbarkStudios/cargo-deny"."platforms.linux-arm64"]
-checksum = "sha256:e35a08517fd126a360361b316af76fbbbb55e608ce765010a9b5a537851b80fd"
+checksum = "sha256:7058ed596d0c395c793f8b9da2a5f9c1701bcf80988bead0e3774b30fc15b68d"
 checksum_source = "mise-versions"
-url = "https://github.com/EmbarkStudios/cargo-deny/releases/download/0.22.2/cargo-deny-0.22.2-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/EmbarkStudios/cargo-deny/releases/assets/801044294"
+url = "https://github.com/EmbarkStudios/cargo-deny/releases/download/0.22.3/cargo-deny-0.22.3-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/EmbarkStudios/cargo-deny/releases/assets/826467524"
 
 [tools."aqua:EmbarkStudios/cargo-deny"."platforms.linux-arm64-musl"]
-checksum = "sha256:e35a08517fd126a360361b316af76fbbbb55e608ce765010a9b5a537851b80fd"
+checksum = "sha256:7058ed596d0c395c793f8b9da2a5f9c1701bcf80988bead0e3774b30fc15b68d"
 checksum_source = "mise-versions"
-url = "https://github.com/EmbarkStudios/cargo-deny/releases/download/0.22.2/cargo-deny-0.22.2-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/EmbarkStudios/cargo-deny/releases/assets/801044294"
+url = "https://github.com/EmbarkStudios/cargo-deny/releases/download/0.22.3/cargo-deny-0.22.3-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/EmbarkStudios/cargo-deny/releases/assets/826467524"
 
 [tools."aqua:EmbarkStudios/cargo-deny"."platforms.linux-x64"]
-checksum = "sha256:9f831cfb5d03a5093c0810091a7bd3b5e4724a1288cbe5718d8ce8cef2590adf"
-url = "https://github.com/EmbarkStudios/cargo-deny/releases/download/0.22.2/cargo-deny-0.22.2-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/EmbarkStudios/cargo-deny/releases/assets/801043672"
+checksum = "sha256:f035cdae94653ba549241b4ef9e442b35649e9f7f5c1ee462381571763a9ff8c"
+url = "https://github.com/EmbarkStudios/cargo-deny/releases/download/0.22.3/cargo-deny-0.22.3-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/EmbarkStudios/cargo-deny/releases/assets/826466119"
 
 [tools."aqua:EmbarkStudios/cargo-deny"."platforms.linux-x64-musl"]
-checksum = "sha256:9f831cfb5d03a5093c0810091a7bd3b5e4724a1288cbe5718d8ce8cef2590adf"
+checksum = "sha256:f035cdae94653ba549241b4ef9e442b35649e9f7f5c1ee462381571763a9ff8c"
 checksum_source = "mise-versions"
-url = "https://github.com/EmbarkStudios/cargo-deny/releases/download/0.22.2/cargo-deny-0.22.2-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/EmbarkStudios/cargo-deny/releases/assets/801043672"
+url = "https://github.com/EmbarkStudios/cargo-deny/releases/download/0.22.3/cargo-deny-0.22.3-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/EmbarkStudios/cargo-deny/releases/assets/826466119"
 
 [tools."aqua:EmbarkStudios/cargo-deny"."platforms.macos-arm64"]
-checksum = "sha256:901e729e66a544985d85762b75d6e109e06a67372c8176a4faf7ef30ec2468cd"
+checksum = "sha256:be9bf38764d7b87998a27cd1897e507161bd6ac18fca12609cb292b6853ba4c9"
 checksum_source = "mise-versions"
-url = "https://github.com/EmbarkStudios/cargo-deny/releases/download/0.22.2/cargo-deny-0.22.2-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/EmbarkStudios/cargo-deny/releases/assets/801047236"
+url = "https://github.com/EmbarkStudios/cargo-deny/releases/download/0.22.3/cargo-deny-0.22.3-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/EmbarkStudios/cargo-deny/releases/assets/826475150"
 
 [tools."aqua:EmbarkStudios/cargo-deny"."platforms.windows-x64"]
-checksum = "sha256:da696b3647f5a661d599807cadb13ed120e56fb421ee3ef113082c274194572c"
+checksum = "sha256:244ce1116e926a0c16dec32fffcaac92f6580c14768c8609c3be6861291d724c"
 checksum_source = "mise-versions"
-url = "https://github.com/EmbarkStudios/cargo-deny/releases/download/0.22.2/cargo-deny-0.22.2-x86_64-pc-windows-msvc.tar.gz"
-url_api = "https://api.github.com/repos/EmbarkStudios/cargo-deny/releases/assets/801050064"
+url = "https://github.com/EmbarkStudios/cargo-deny/releases/download/0.22.3/cargo-deny-0.22.3-x86_64-pc-windows-msvc.tar.gz"
+url_api = "https://api.github.com/repos/EmbarkStudios/cargo-deny/releases/assets/826474249"
 
 [[tools."aqua:atlassian.com/acli"]]
-version = "1.3.41-stable"
+version = "1.3.42-stable"
 backend = "aqua:atlassian.com/acli"
 specifiers = ["latest"]
 
 [tools."aqua:atlassian.com/acli"."platforms.linux-arm64"]
-checksum = "sha256:8fc76175d2b1e11f9b9a817160c51115d023fcac548a041ec1cc6a4c73ac17ba"
-url = "https://acli.atlassian.com/linux/1.3.41-stable/acli_1.3.41-stable_linux_arm64.tar.gz"
+checksum = "sha256:5342418e889b5f90f7d6f7c66ecb8049f3d2429eaddbf0913cb78682139010b7"
+url = "https://acli.atlassian.com/linux/1.3.42-stable/acli_1.3.42-stable_linux_arm64.tar.gz"
 
 [tools."aqua:atlassian.com/acli"."platforms.linux-arm64-musl"]
-checksum = "sha256:8fc76175d2b1e11f9b9a817160c51115d023fcac548a041ec1cc6a4c73ac17ba"
-url = "https://acli.atlassian.com/linux/1.3.41-stable/acli_1.3.41-stable_linux_arm64.tar.gz"
+checksum = "sha256:5342418e889b5f90f7d6f7c66ecb8049f3d2429eaddbf0913cb78682139010b7"
+url = "https://acli.atlassian.com/linux/1.3.42-stable/acli_1.3.42-stable_linux_arm64.tar.gz"
 
 [tools."aqua:atlassian.com/acli"."platforms.linux-x64"]
-checksum = "blake3:3b44d5515129a65712d0cc4b647c83b451154214523c0294935d1b0b12e479e4"
-url = "https://acli.atlassian.com/linux/1.3.41-stable/acli_1.3.41-stable_linux_amd64.tar.gz"
+checksum = "blake3:6a3c3510de120ba69b5418392114b0516004f09ea5b409a6e19b6b6c0dedd0a4"
+url = "https://acli.atlassian.com/linux/1.3.42-stable/acli_1.3.42-stable_linux_amd64.tar.gz"
 
 [tools."aqua:atlassian.com/acli"."platforms.linux-x64-musl"]
-checksum = "sha256:fbc8cd5fa1476dfa045ea91d259157d3910e6b8b46eebe7be2d43d9bdcd69541"
-url = "https://acli.atlassian.com/linux/1.3.41-stable/acli_1.3.41-stable_linux_amd64.tar.gz"
+checksum = "sha256:140d0a3a688cec7e1aa209a3592b129669ce983109da063c3539b4a930021967"
+url = "https://acli.atlassian.com/linux/1.3.42-stable/acli_1.3.42-stable_linux_amd64.tar.gz"
 
 [tools."aqua:atlassian.com/acli"."platforms.macos-arm64"]
-checksum = "sha256:2e859178c6b5079374e28a486f9e11d38a942cfb49457f60ab76d04146518912"
-url = "https://acli.atlassian.com/darwin/1.3.41-stable/acli_1.3.41-stable_darwin_arm64.tar.gz"
+checksum = "sha256:af986b4ebcd9bcc3c60515b60b3057f7ae11e9139dee72502d46192c6a5aff9e"
+url = "https://acli.atlassian.com/darwin/1.3.42-stable/acli_1.3.42-stable_darwin_arm64.tar.gz"
 
 [tools."aqua:atlassian.com/acli"."platforms.macos-x64"]
-checksum = "sha256:38185ef345e820a8512bdc69c6f6543304b644774c376446569866591c97cfb2"
-url = "https://acli.atlassian.com/darwin/1.3.41-stable/acli_1.3.41-stable_darwin_amd64.tar.gz"
+checksum = "sha256:6dd83aa7e40ce2a9b192f476840ac93866e5cf5a60fd463afcc7f7487d409630"
+url = "https://acli.atlassian.com/darwin/1.3.42-stable/acli_1.3.42-stable_darwin_amd64.tar.gz"
 
 [tools."aqua:atlassian.com/acli"."platforms.windows-x64"]
-checksum = "sha256:5ec8f4a8c69491eaf6c3cc5821dd5bda6f023402af4a37553078ee767e9a5d44"
-url = "https://acli.atlassian.com/windows/1.3.41-stable/acli_1.3.41-stable_windows_amd64.zip"
+checksum = "sha256:779ec82735bbd8227f71a04d4450f0946c72963625a27d59ce9f5f1f84c7bbf0"
+url = "https://acli.atlassian.com/windows/1.3.42-stable/acli_1.3.42-stable_windows_amd64.zip"
 
 [[tools."aqua:gitleaks/gitleaks"]]
 version = "8.30.1"
@@ -264,8 +264,8 @@ url = "https://github.com/rustsec/rustsec/releases/download/cargo-audit/v0.23.0/
 url_api = "https://api.github.com/repos/rustsec/rustsec/releases/assets/731651972"
 
 [[tools."npm:@herb-tools/language-server"]]
-version = "0.11.2"
-aube = { path = "locks/npm-herb-tools-language-server/0.11.2", digest = "sha256:fac134f779600cb221220513eb6bce903103ce8730a315d76057b9e0456bde61" }
+version = "0.11.3"
+aube = { path = "locks/npm-herb-tools-language-server/0.11.3", digest = "sha256:7bddb3fd71967c15c13d19acb027d753759f480aee5361da46b4b318f06e870b" }
 backend = "npm:@herb-tools/language-server"
 specifiers = ["latest"]
 
@@ -276,9 +276,9 @@ backend = "npm:@tobilu/qmd"
 specifiers = ["latest"]
 
 [[tools.ruby]]
-version = "4.0.9"
+version = "4.0.10"
 backend = "core:ruby"
-specifiers = ["4.0.9"]
+specifiers = ["4.0.10"]
 
 [tools.ruby.options]
 compile = "false"
@@ -287,37 +287,37 @@ ruby_build_repo = "https://github.com/rbenv/ruby-build.git"
 ruby_install = "false"
 
 [tools.ruby."platforms.linux-arm64"]
-checksum = "sha256:e115ae4dce7193d862e1f105d7969472f0fcead4a440bbb08c9af92528ed0dd9"
-url = "https://github.com/jdx/ruby/releases/download/4.0.9-1/ruby-4.0.9.arm64_linux.tar.gz"
+checksum = "sha256:7fc0d41eeb2224105a9ec6d4376f6e3d0cf84889eb5e65916f3876ccb234e4f2"
+url = "https://github.com/jdx/ruby/releases/download/4.0.10-2/ruby-4.0.10.arm64_linux.tar.gz"
 provenance = "github-attestations"
 
 [tools.ruby."platforms.linux-arm64-musl"]
-checksum = "sha256:c35350682ff050b79702d57ade4516e7336063f510155d19fb2fb5b3f3909511"
-url = "https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.9.tar.gz"
+checksum = "sha256:b53eef3371fa5d3e3b74340edcd015f06d5d8853968d4e539a5264fce41ed9f1"
+url = "https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.10.tar.gz"
 
 [tools.ruby."platforms.linux-x64"]
-checksum = "sha256:7e74db7ddb8f44f534fa4937d98b6d1691e053c5c190af6d130464b0467e87c4"
-url = "https://github.com/jdx/ruby/releases/download/4.0.9-1/ruby-4.0.9.x86_64_linux.tar.gz"
+checksum = "sha256:d3d209d2369105c59423c838e9c9942e65ebf491ba4a4f8da5dfaea6c2fce5c2"
+url = "https://github.com/jdx/ruby/releases/download/4.0.10-2/ruby-4.0.10.x86_64_linux.tar.gz"
 provenance = "github-attestations"
 
 [tools.ruby."platforms.linux-x64-musl"]
-checksum = "sha256:c35350682ff050b79702d57ade4516e7336063f510155d19fb2fb5b3f3909511"
-url = "https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.9.tar.gz"
+checksum = "sha256:b53eef3371fa5d3e3b74340edcd015f06d5d8853968d4e539a5264fce41ed9f1"
+url = "https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.10.tar.gz"
 
 [tools.ruby."platforms.macos-arm64"]
-checksum = "sha256:6eca5d2aaf6bb6c805daa31b4139a3c974526f41dae990ab0cef0ee3db8ea5d1"
-url = "https://github.com/jdx/ruby/releases/download/4.0.9-1/ruby-4.0.9.macos.tar.gz"
+checksum = "sha256:e25646145e6502c64a6c95531e2e04ad0e75b0a1aa0efa444ba741a7601b0dab"
+url = "https://github.com/jdx/ruby/releases/download/4.0.10-2/ruby-4.0.10.macos.tar.gz"
 provenance = "github-attestations"
 
 [tools.ruby."platforms.macos-x64"]
-checksum = "sha256:c35350682ff050b79702d57ade4516e7336063f510155d19fb2fb5b3f3909511"
-url = "https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.9.tar.gz"
+checksum = "sha256:b53eef3371fa5d3e3b74340edcd015f06d5d8853968d4e539a5264fce41ed9f1"
+url = "https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.10.tar.gz"
 
 [[tools.ruby]]
-version = "4.0.9"
+version = "4.0.10"
 backend = "core:ruby"
-specifiers = ["4.0.9"]
+specifiers = ["4.0.10"]
 
 [tools.ruby."platforms.windows-x64"]
-checksum = "sha256:1dc0715916251a13c4f6a550a3da1f2c726bff869371fd573a65234c008f47b4"
-url = "https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-4.0.9-1/rubyinstaller-4.0.9-1-x64.7z"
+checksum = "sha256:0d8f693bb4027378d2c92c285c0bb405f9825623bfbf2caad0d52acabbd4978c"
+url = "https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-4.0.10-1/rubyinstaller-4.0.10-1-x64.7z"

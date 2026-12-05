@@ -9,7 +9,7 @@
 "github:rustsec/rustsec" = { version = "latest", version_prefix = "cargo-audit/v", bin = "cargo-audit" }
 "npm:@herb-tools/language-server" = "latest"
 "npm:@tobilu/qmd" = "latest"
-ruby = "4.0.9"
+ruby = "4.0.10"
 
 [settings]
 lockfile = true
