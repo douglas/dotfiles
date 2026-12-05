@@ -1,0 +1,12 @@
+{
+  "rows": 3,
+  "cols": 3,
+  "gestures": {
+    "enabled": true,
+    "openFingers": 3,
+    "moveFingers": 4,
+    "openDistance": 300,
+    "moveDistance": 300,
+    "openPositive": true
+  }
+}
