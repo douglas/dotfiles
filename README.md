@@ -48,16 +48,9 @@ update-dotfiles
 
 `update-dotfiles` is a thin wrapper around `dotlayer update`, which pulls configured repos, restows matching packages, and runs configured system-file hooks.
 
-On Omarchy, upgrading the `hyprland` package also rebuilds the local
-Hyprtasking checkout against the new headers. It hot-reloads only when the
-running compositor matches; otherwise the freshly built plugin is loaded at
-the next Hyprland start. Failures are logged in
-`~/.local/state/hyprtasking/rebuild-after-hyprland-upgrade.log`.
-
 The Omarchy post-update hook restores all detected `config-omarchy` layers,
 including the laptop model, using dotlayer's resolver. It preserves migration
 changes for review and skips adoption when the checkout has uncommitted work.
-Hyprtasking rebuild checks still run when adoption is skipped.
 
 Shell layout and idle preferences live in `shell.json`, one copy per profile
 (`config-omarchy-desktop` and `config-omarchy-laptop`; laptops leave the GPU

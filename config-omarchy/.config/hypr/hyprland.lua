@@ -10,8 +10,9 @@ dofile((os.getenv("OMARCHY_PATH") or "/usr/share/omarchy") .. "/default/hypr/boo
 -- keeping core window-manager bindings:
 -- omarchy_preinstalled_bindings = false
 
--- hyprtasking owns the 3- and 4-finger swipes (hypr/hyprtasking_profile.lua),
--- so Omarchy's default gestures on the same fingers would fire twice.
+-- Spaces (the Omarchy shell plugin) owns the 3- and 4-finger swipes, set in
+-- omarchy/spaces.json, so Omarchy's default gestures on the same fingers would
+-- fire twice.
 omarchy_default_gestures = false
 
 -- macOS-style Cmd key (replaces xremap). Record every bind from here on, so
