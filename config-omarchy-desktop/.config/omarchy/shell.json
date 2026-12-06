@@ -48,7 +48,7 @@
           "id": "omarchy.menu"
         },
         {
-          "id": "io.github.douglas.workspaces9"
+          "id": "io.github.douglas.spaces"
         }
       ],
       "right": [
@@ -164,6 +164,9 @@
     },
     {
       "id": "douglas.polkit"
+    },
+    {
+      "id": "io.github.douglas.spaces"
     }
   ],
   "version": 1,
