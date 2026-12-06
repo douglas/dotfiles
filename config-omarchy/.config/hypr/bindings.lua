@@ -86,7 +86,7 @@ hl.unbind("SUPER + SHIFT + TAB")
 o.bind("SUPER + TAB", "Next global app", function() cycle_global_app(true) end)
 o.bind("SUPER + SHIFT + TAB", "Previous global app", function() cycle_global_app(false) end)
 
-require("default.hypr.require_optional").module("hypr.hyprtasking")
+require("default.hypr.require_optional").module("hypr.spaces")
 
 -- Desk plugin keys; only the desktop layer ships this file.
 require("default.hypr.require_optional").module("hypr.desk")

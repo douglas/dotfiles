@@ -11,10 +11,6 @@ o.launch_on_start("zscaler-tray-after-status-notifier")
 -- See omacom/omarchy#12228 and #8574.
 o.launch_on_start("env GSETTINGS_BACKEND=memory uwsm-app -- 1password --silent")
 
--- Built locally against the installed Hyprland headers. This is kept outside
--- Omarchy's defaults so package upgrades do not replace the plugin setup.
-o.launch_on_start("hyprctl plugin load $HOME/src/hyprtasking/build/libhyprtasking.so")
-
 -- Drop the `herdr server` launch from Omarchy's autostart. This setup doesn't
 -- use the herdr CLI (Install/Omarchy/01-packages.sh removes it), and uwsm-app
 -- shows an error notification for a command that isn't installed. Omarchy

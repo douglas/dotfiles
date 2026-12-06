@@ -64,7 +64,7 @@ Shell layout and idle preferences live in `shell.json`, one copy per profile
 graph out of the system monitor). `omarchy-shell-json-relink` saves shell edits
 back into the copy for the machine's profile;
 supported font, spacing, and bar sizing overrides live in `shell.toml`.
-Hyprtasking gestures are loaded from each profile's `hyprtasking_profile.lua`.
+The Spaces overview (`hypr/spaces.lua` binds it) reads its grid and gestures from `omarchy/spaces.json`.
 The `f18` layer also stores its monitor defaults and the saved laptop-only
 hyprmoncfg profile. Generated `hyprmoncfg-monitors.lua` remains machine-local
 and loads last, so layouts chosen through hyprmoncfg take precedence.
