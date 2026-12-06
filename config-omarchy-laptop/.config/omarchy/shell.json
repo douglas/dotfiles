@@ -45,7 +45,7 @@
           "id": "omarchy.menu"
         },
         {
-          "id": "io.github.douglas.workspaces9"
+          "id": "io.github.douglas.spaces"
         }
       ],
       "right": [
@@ -152,6 +152,9 @@
     },
     {
       "id": "io.voxtype.settings"
+    },
+    {
+      "id": "io.github.douglas.spaces"
     }
   ],
   "version": 1
