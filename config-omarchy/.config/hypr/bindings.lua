@@ -86,6 +86,11 @@ hl.unbind("SUPER + SHIFT + TAB")
 o.bind("SUPER + TAB", "Next global app", function() cycle_global_app(true) end)
 o.bind("SUPER + SHIFT + TAB", "Previous global app", function() cycle_global_app(false) end)
 
+-- Shelf (~/src/omarchy-shelf): thumbnails of minimized windows; replaces
+-- Omarchy's SUPER+SHIFT+M (Music).
+hl.unbind("SUPER + SHIFT + M")
+o.bind("SUPER + SHIFT + M", "Minimized windows (Shelf)", { panel = "io.github.douglas.shelf" })
+
 require("default.hypr.require_optional").module("hypr.spaces")
 
 -- Desk plugin keys; only the desktop layer ships this file.
