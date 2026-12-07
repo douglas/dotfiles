@@ -86,10 +86,9 @@ hl.unbind("SUPER + SHIFT + TAB")
 o.bind("SUPER + TAB", "Next global app", function() cycle_global_app(true) end)
 o.bind("SUPER + SHIFT + TAB", "Previous global app", function() cycle_global_app(false) end)
 
--- Shelf (~/src/omarchy-shelf): thumbnails of minimized windows; replaces
--- Omarchy's SUPER+SHIFT+M (Music).
-hl.unbind("SUPER + SHIFT + M")
-o.bind("SUPER + SHIFT + M", "Minimized windows (Shelf)", { panel = "io.github.douglas.shelf" })
+-- Shelf (~/src/omarchy-shelf): thumbnails of minimized windows on CTRL+Cmd+M.
+-- Cmd (Left Alt or the Keychron's F18) is MOD3; see ~/.config/xkb/symbols/mackeys.
+o.bind("CTRL + MOD3 + M", "Minimized windows (Shelf)", { panel = "io.github.douglas.shelf" })
 
 require("default.hypr.require_optional").module("hypr.spaces")
 
