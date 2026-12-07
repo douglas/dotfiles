@@ -167,6 +167,9 @@
     },
     {
       "id": "io.github.douglas.spaces"
+    },
+    {
+      "id": "io.github.douglas.shelf"
     }
   ],
   "version": 1,
