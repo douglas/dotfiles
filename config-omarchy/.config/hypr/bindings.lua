@@ -78,7 +78,7 @@ local function cycle_global_app(next)
   local target = applications[target_index]
 
   hl.dispatch(hl.dsp.focus({ window = target }))
-  hl.dispatch(hl.dsp.window.bring_to_top({ window = target }))
+  hl.dispatch(hl.dsp.window.bring_to_top())
 end
 
 hl.unbind("SUPER + TAB")
