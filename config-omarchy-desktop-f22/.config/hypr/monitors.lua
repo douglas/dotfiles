@@ -36,7 +36,7 @@
 -- Variable refresh rate (0 = off, 1 = always, 2 = fullscreen only, 3 = fullscreen games/video).
 -- hl.config({ misc = { vrr = 2 } })
 
--- Kept from your earlier monitors.lua, which is saved as monitors.lua.bak.1796442964.
+-- The P40WD-40 at its full resolution and refresh rate.
 hl.monitor({
   output = "desc:Lenovo Group Limited P40WD-40",
   mode = "5120x2160@120",
