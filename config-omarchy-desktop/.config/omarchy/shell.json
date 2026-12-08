@@ -37,7 +37,13 @@
           "id": "omarchy.weather"
         },
         {
-          "id": "io.github.douglas.agents-plus"
+          "id": "io.github.douglas.ai-usage",
+          "warningState": {
+            "codex:Spend limit": {
+              "period": "2027-01-01T00:00:00Z",
+              "fired": false
+            }
+          }
         },
         {
           "id": "omarchy.system-update"
