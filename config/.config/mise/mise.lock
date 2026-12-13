@@ -3,50 +3,51 @@
 lockfile_version = 3
 
 [[tools."aqua:CircleCI-Public/circleci-cli"]]
-version = "1.22.0"
+version = "1.23.0"
 backend = "aqua:CircleCI-Public/circleci-cli"
 specifiers = ["latest"]
 
 [tools."aqua:CircleCI-Public/circleci-cli"."platforms.linux-arm64"]
-checksum = "sha256:8fde9157a3cf89d38ecab3aa997617e8ff65ff03f7a11d1c85cf40f50e251d08"
+checksum = "sha256:bf4cd727aab36dc0c244c4f7327a9d0f965290f19102596d78a9019cead6c1d5"
 checksum_source = "mise-versions"
-url = "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.22.0/circleci-cli_1.22.0_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/CircleCI-Public/circleci-cli/releases/assets/828729671"
+url = "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.23.0/circleci-cli_1.23.0_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/CircleCI-Public/circleci-cli/releases/assets/851319583"
 
 [tools."aqua:CircleCI-Public/circleci-cli"."platforms.linux-arm64-musl"]
-checksum = "sha256:8fde9157a3cf89d38ecab3aa997617e8ff65ff03f7a11d1c85cf40f50e251d08"
+checksum = "sha256:bf4cd727aab36dc0c244c4f7327a9d0f965290f19102596d78a9019cead6c1d5"
 checksum_source = "mise-versions"
-url = "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.22.0/circleci-cli_1.22.0_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/CircleCI-Public/circleci-cli/releases/assets/828729671"
+url = "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.23.0/circleci-cli_1.23.0_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/CircleCI-Public/circleci-cli/releases/assets/851319583"
 
 [tools."aqua:CircleCI-Public/circleci-cli"."platforms.linux-x64"]
-checksum = "sha256:01f230b2ff65ee638a3233a90b969cadd4dc7b1ec3ce400cb4bd81e9717154a4"
-url = "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.22.0/circleci-cli_1.22.0_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/CircleCI-Public/circleci-cli/releases/assets/828729664"
+checksum = "sha256:263a30dec51382018aec019ea0a67a0cb5b6bc263a4a9589a4422461ccdd6e99"
+checksum_source = "mise-versions"
+url = "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.23.0/circleci-cli_1.23.0_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/CircleCI-Public/circleci-cli/releases/assets/851319582"
 
 [tools."aqua:CircleCI-Public/circleci-cli"."platforms.linux-x64-musl"]
-checksum = "sha256:01f230b2ff65ee638a3233a90b969cadd4dc7b1ec3ce400cb4bd81e9717154a4"
+checksum = "sha256:263a30dec51382018aec019ea0a67a0cb5b6bc263a4a9589a4422461ccdd6e99"
 checksum_source = "mise-versions"
-url = "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.22.0/circleci-cli_1.22.0_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/CircleCI-Public/circleci-cli/releases/assets/828729664"
+url = "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.23.0/circleci-cli_1.23.0_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/CircleCI-Public/circleci-cli/releases/assets/851319582"
 
 [tools."aqua:CircleCI-Public/circleci-cli"."platforms.macos-arm64"]
-checksum = "sha256:90dfc7bc5b89862f0360a7f2a34e9e63e1fbebaad89aeec6e331dc7dac56c6fc"
+checksum = "sha256:95e95be15af095b13e77479ca03f75189ae1172bcd697518706c90c9c0072910"
 checksum_source = "mise-versions"
-url = "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.22.0/circleci-cli_1.22.0_darwin_arm64.tar.gz"
-url_api = "https://api.github.com/repos/CircleCI-Public/circleci-cli/releases/assets/828729773"
+url = "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.23.0/circleci-cli_1.23.0_darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/CircleCI-Public/circleci-cli/releases/assets/851319584"
 
 [tools."aqua:CircleCI-Public/circleci-cli"."platforms.macos-x64"]
-checksum = "sha256:5d16d6a0114f5ef4ec55d34dbc00b2d53bbc3b8c3e6e48c967a1801c15fdc0d9"
+checksum = "sha256:e35ba83af158967bf5e8108b7b7c5dcb9f5543355de80a67cadc7a6c7ad81f2c"
 checksum_source = "mise-versions"
-url = "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.22.0/circleci-cli_1.22.0_darwin_amd64.tar.gz"
-url_api = "https://api.github.com/repos/CircleCI-Public/circleci-cli/releases/assets/828729665"
+url = "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.23.0/circleci-cli_1.23.0_darwin_amd64.tar.gz"
+url_api = "https://api.github.com/repos/CircleCI-Public/circleci-cli/releases/assets/851319586"
 
 [tools."aqua:CircleCI-Public/circleci-cli"."platforms.windows-x64"]
-checksum = "sha256:e44c86797c4439aacb8fa329d81956e614a1b23b2a7e8cb709b4954daa9cc0d4"
+checksum = "sha256:7f9cb044ec43b12baf399e0248b4a5c502d83c10ad7ca7fde2cff6715007ad3f"
 checksum_source = "mise-versions"
-url = "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.22.0/circleci-cli_1.22.0_windows_amd64.zip"
-url_api = "https://api.github.com/repos/CircleCI-Public/circleci-cli/releases/assets/828729771"
+url = "https://github.com/CircleCI-Public/circleci-cli/releases/download/v1.23.0/circleci-cli_1.23.0_windows_amd64.zip"
+url_api = "https://api.github.com/repos/CircleCI-Public/circleci-cli/releases/assets/851319655"
 
 [[tools."aqua:EmbarkStudios/cargo-deny"]]
 version = "0.22.3"
