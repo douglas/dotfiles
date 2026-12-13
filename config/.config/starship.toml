@@ -6,13 +6,7 @@ format = """
 [](surface0)\
 $os\
 $username\
-${custom.host_f22}\
-${custom.host_f35}\
-${custom.host_f18}\
-${custom.host_av8}\
-${custom.host_f15}\
-${custom.host_su34}\
-${custom.host_other}\
+${custom.host}\
 $directory\
 [](fg:peach bg:green)\
 $git_branch\
@@ -182,44 +176,13 @@ style_user = "bg:surface0 fg:text"
 style_root = "bg:surface0 fg:text"
 format = '[ $user ]($style)'
 
-# One segment per machine, each in its own colour, so you can tell at a
-# glance which machine a terminal is on. Unknown machines fall back to grey.
+# The machine's short hostname, in red on every machine.
 
-[custom.host_f22]
-when = '[[ ${HOSTNAME%%.*} == f22 ]]'
-shell = ["bash", "--norc", "--noprofile"]
-format = '[](bg:red fg:surface0)[ f22 ](bg:red fg:mantle)[](bg:peach fg:red)'
-
-[custom.host_f35]
-when = '[[ ${HOSTNAME%%.*} == f35 ]]'
-shell = ["bash", "--norc", "--noprofile"]
-format = '[](bg:yellow fg:surface0)[ f35 ](bg:yellow fg:mantle)[](bg:peach fg:yellow)'
-
-[custom.host_f18]
-when = '[[ ${HOSTNAME%%.*} == f18 ]]'
-shell = ["bash", "--norc", "--noprofile"]
-format = '[](bg:lavender fg:surface0)[ f18 ](bg:lavender fg:mantle)[](bg:peach fg:lavender)'
-
-[custom.host_av8]
-when = '[[ ${HOSTNAME%%.*} == av8 ]]'
-shell = ["bash", "--norc", "--noprofile"]
-format = '[](bg:sapphire fg:surface0)[ av8 ](bg:sapphire fg:mantle)[](bg:peach fg:sapphire)'
-
-[custom.host_f15]
-when = '[[ ${HOSTNAME%%.*} == f15 ]]'
-shell = ["bash", "--norc", "--noprofile"]
-format = '[](bg:rosewater fg:surface0)[ f15 ](bg:rosewater fg:mantle)[](bg:peach fg:rosewater)'
-
-[custom.host_su34]
-when = '[[ ${HOSTNAME%%.*} == su34 ]]'
-shell = ["bash", "--norc", "--noprofile"]
-format = '[](bg:flamingo fg:surface0)[ su34 ](bg:flamingo fg:mantle)[](bg:peach fg:flamingo)'
-
-[custom.host_other]
+[custom.host]
 command = 'echo "${HOSTNAME%%.*}"'
-when = '[[ ! ${HOSTNAME%%.*} =~ ^(f22|f35|f18|av8|f15|su34)$ ]]'
+when = true
 shell = ["bash", "--norc", "--noprofile"]
-format = '[](bg:surface2 fg:surface0)[ $output ](bg:surface2 fg:mantle)[](bg:peach fg:surface2)'
+format = '[](bg:red fg:surface0)[ $output ](bg:red fg:mantle)[](bg:peach fg:red)'
 
 [directory]
 style = "fg:mantle bg:peach"
