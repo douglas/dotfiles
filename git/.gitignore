@@ -38,6 +38,8 @@ tsconfig.json
 
 # Mise (local Ruby version management)
 mise.toml
+mise.lock
+.mise/
 
 # Council configuration
 .council*
