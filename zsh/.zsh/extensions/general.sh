@@ -29,6 +29,13 @@ export RUBY_CONFIGURE_OPTS=--enable-yjit
 export PATH="$PATH:$HOME/go/bin"
 
 ##
+## Node.js
+##
+if [[ "${NODE_OPTIONS:-}" != *--max-old-space-size=* ]]; then
+  export NODE_OPTIONS="${NODE_OPTIONS:+$NODE_OPTIONS }--max-old-space-size=8192"
+fi
+
+##
 ## Networking
 ##
 
